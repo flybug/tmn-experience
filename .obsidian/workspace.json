@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "README.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -190,9 +190,9 @@
   },
   "active": "99b356ec211f1a04",
   "lastOpenFiles": [
-    "doc/fm.md",
     "doc/tech_path.md",
     "doc/network.md",
-    "README.md"
+    "README.md",
+    "doc/fm.md"
   ]
 }
